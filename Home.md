@@ -124,23 +124,22 @@ The app follows a modular architecture with separate activities for different fe
 
 ***
 ## Dependencies
-MPAndroidChart: For bar charts in summaries
-Markwon: For rendering release notes in Markdown
-Material Components: For UI elements
+* MPAndroidChart: For bar charts in summaries
+* Markwon: For rendering release notes in Markdown
+* Material Components: For UI elements
 
 ## Code Organization
-Activities: Each feature has its own activity (e.g., MainActivity, GoalsActivity)
-Adapters: RecyclerView adapters for lists (e.g., GoalsAdapter)
-Database Helpers: Separate classes for data handling (GoalsDatabaseHelper, MeditationLogDatabaseHelper)
-Utilities: Theme management in BaseActivity
+* Activities: Each feature has its own activity (e.g., MainActivity, GoalsActivity)
+* Adapters: RecyclerView adapters for lists (e.g., GoalsAdapter)
+* Database Helpers: Separate classes for data handling (GoalsDatabaseHelper, MeditationLogDatabaseHelper)
+* Utilities: Theme management in BaseActivity
 
 ## Testing Considerations
-Unit Tests: Add test cases for database operations
-UI Tests: Verify chart rendering and navigation
-Edge Cases: Handle date boundaries in summary calculations
+* Unit Tests: Add test cases for database operations
+* UI Tests: Verify chart rendering and navigation
+* Edge Cases: Handle date boundaries in summary calculations
 
 Screenshot Placement Guide:
-
     Main screen: docs/screenshots/main_screen.png
     Goal creation: docs/screenshots/goal_creation.png
     Weekly summary: docs/screenshots/weekly_summary.png
