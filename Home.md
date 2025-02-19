@@ -98,7 +98,7 @@ The app follows a modular architecture with separate activities for different fe
 
 ### 6. Release Notes (ReleaseNotesActivity)
 * Layout:
-  * activity_releasenotes.xml
+  * activity_releasenotes.xml + release_items.xml + release_notes.txt (RecyclerView)
 * Functionality:
   * Displays version history from release_notes.txt
   * Markdown rendering with table support
@@ -106,6 +106,17 @@ The app follows a modular architecture with separate activities for different fe
 * Code Reference:
   * Data loading: ReleaseNotesActivity.java (readReleaseNotes)
   * Markdown processing: ReleaseNotesAdapter (Markwon integration)
+
+### 7. Menu drawer (BaseActivity)
+* Layout: 
+  * activity_menu_drawer.xml + activity_base.xml
+* Functionality:
+  * Access other screens 
+  * Export button
+  * Import button
+* Screenshots
+* Code Reference:
+  * Data loading: BaseActivity.java
 
 ## Database Structure
 **Meditation Logs Database (meditation_logs.db)**
